@@ -1,0 +1,54 @@
+{
+  "proofBytes": 576,
+  "transport": "OPSTACK",
+  "revocationDelay": "seconds from the L1 timestamp of the last accepted pre-rotation observation, at most 768",
+  "maxRootAgeSeconds": 768,
+  "proofs": {
+    "submit_root_L2A": {
+      "proveMillis": 0,
+      "proofBytes": 0,
+      "wallSeconds": 0,
+      "gasUsed": 823092
+    },
+    "submit_root_L2B": {
+      "proveMillis": 0,
+      "proofBytes": 0,
+      "wallSeconds": 0,
+      "gasUsed": 823092
+    },
+    "follower_spend_l2a": {
+      "proveMillis": 29099,
+      "proofBytes": 576,
+      "wallSeconds": 29.103,
+      "gasUsed": 510152
+    },
+    "follower_spend_l2b": {
+      "proveMillis": 31318,
+      "proofBytes": 576,
+      "wallSeconds": 31.328,
+      "gasUsed": 510128
+    },
+    "escape_l2a": {
+      "proveMillis": 30942,
+      "proofBytes": 576,
+      "wallSeconds": 30.953,
+      "gasUsed": 988021
+    },
+    "rotate": {
+      "proveMillis": 20155,
+      "proofBytes": 576,
+      "wallSeconds": 20.162
+    },
+    "spend_during_revocation_delay": {
+      "proveMillis": 28490,
+      "proofBytes": 576,
+      "wallSeconds": 28.502
+    },
+    "post_rotate_spend_l2b": {
+      "proveMillis": 21049,
+      "proofBytes": 576,
+      "wallSeconds": 21.053,
+      "gasUsed": 510164
+    }
+  }
+}
